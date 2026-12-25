@@ -1,5 +1,0 @@
-"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","14643","tc02_AddToCart","Ecommerce API Regression Suite","Tue Dec 15 20:46:59 GMT 2026","passed","Tue Dec 15 20:47:14 GMT 2026","tests.E2ETest","Regression Tests","tests.E2ETest","tc02_AddToCart"
-"","18327","tc04_DeleteCart","Ecommerce API Regression Suite","Tue Dec 15 20:47:28 GMT 2026","passed","Tue Dec 15 20:47:47 GMT 2026","tests.E2ETest","Regression Tests","tests.E2ETest","tc04_DeleteCart"
-"","8500","tc01_LoginAndProductSearchByID","Ecommerce API Regression Suite","Tue Dec 15 20:46:51 GMT 2026","passed","Tue Dec 15 20:46:59 GMT 2026","tests.E2ETest","Regression Tests","tests.E2ETest","tc01_LoginAndProductSearchByID"
-"","14224","tc03_UpdateCart","Ecommerce API Regression Suite","Tue Dec 15 20:47:14 GMT 2026","passed","Tue Dec 15 20:47:28 GMT 2026","tests.E2ETest","Regression Tests","tests.E2ETest","tc03_UpdateCart"
